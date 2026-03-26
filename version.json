@@ -1,0 +1,8 @@
+{
+  "versao": "4.4.0",
+  "data_lancamento": "2025-01-01",
+  "url_download": "PREENCHER_DEPOIS",
+  "sha256": "PREENCHER_DEPOIS",
+  "tamanho_mb": "185",
+  "changelog": "• Módulo de atualização automática implementado\n• Correção no carregamento do histórico de justificativas\n• Melhoria de performance no cache de imagens\n• Ajustes visuais no card de credencial"
+}
